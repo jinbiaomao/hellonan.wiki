@@ -1,6 +1,7 @@
 Welcome to the hellonan wiki!
 
-##### this is public function 
+### this is public function 
+
 ```
 function demoTry(){
     echo 'helloworld';
