@@ -4,6 +4,6 @@ Welcome to the hellonan wiki!
 
 ```
 function demoTry(){
-    echo 'helloworld';
+    echo 'xiangwozheyang';
 }
 ```
